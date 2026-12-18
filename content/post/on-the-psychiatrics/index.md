@@ -1,7 +1,7 @@
 ---
 title: "On The Psychiatrics"
-date: 2026-07-02T12:00:00+08:00
-lastmod: 2026-07-02T12:00:00+08:00
+date: 2026-12-18T09:00:00+08:00
+lastmod: 2026-12-18T09:00:00+08:00
 
 slug: "on-the-psychiatrics"
 description: "The industry that isn't"
