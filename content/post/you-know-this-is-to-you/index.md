@@ -18,7 +18,6 @@ tags:
  - Hypocrisy
  - Social Control
  - Social Manipulation
- - Satire
 
 draft: false
 comments: true
